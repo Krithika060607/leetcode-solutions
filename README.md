@@ -1,0 +1,55 @@
+# 👩‍💻 LeetCode Solutions | Krithika S
+
+Hey there! 👋 I'm **Krithika S**, a Computer Science Engineering student who is currently on a mission to turn chai, curiosity, and occasional debugging struggles into better problem-solving skills. ☕
+
+Welcome to my **LeetCode Solutions Repository!**
+
+This repository is a collection of my solutions as I work towards mastering **Data Structures & Algorithms (DSA)** and **SQL**.
+
+## 🚀 What Am I Working On?
+
+I'm currently focusing on:
+
+- 🧩 **Data Structures & Algorithms:** Arrays, Strings, Hashing, Sliding Window, Two Pointers, Linked Lists, Trees, and more.
+- ☕ **Java:** Practicing problem-solving and improving coding efficiency.
+- 🗄️ **SQL:** Learning database queries, joins, aggregations, and more.
+- 📈 **Problem Solving:** Understanding patterns, optimizing solutions, and exploring different approaches.
+
+*The structure may evolve as I explore more topics.*
+
+## 🎯 My Goal
+
+- Build strong DSA fundamentals.
+- Improve time and space complexity analysis.
+- Solve problems consistently.
+- Strengthen SQL and database concepts.
+- Prepare for technical interviews and campus placements.
+
+## 📊 Progress Tracker
+
+I'm treating every accepted submission as a small victory and every wrong answer as a learning opportunity. 😄
+
+| Focus Area | Status |
+|---|---|
+| DSA with Java | 🔄 In Progress |
+| SQL | 🔄 In Progress |
+| Problem Solving | 🔄 In Progress |
+| Interview Preparation | 🔄 In Progress |
+
+## 💡 My Coding Philosophy
+
+> First, make it work. Then, understand why it works. Finally, make it better!
+
+Some problems take 5 minutes. Some take 5 hours. Both count as progress. :)
+
+---
+
+### 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow developers, learning new technologies, and sharing knowledge.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/krithika-s-4b416a28a/)
+
+**Thanks for stopping by! Happy Coding! 🚀**
+
+*One problem at a time. One bug at a time. One step closer to becoming a better engineer.*
