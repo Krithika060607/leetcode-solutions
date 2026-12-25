@@ -53,3 +53,15 @@ I'm always interested in connecting with fellow developers, learning new technol
 **Thanks for stopping by! Happy Coding! 🚀**
 
 *One problem at a time. One bug at a time. One step closer to becoming a better engineer.*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
+<!---LeetCode Topics End-->
