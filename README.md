@@ -73,4 +73,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Krithika060607/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Krithika060607/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
