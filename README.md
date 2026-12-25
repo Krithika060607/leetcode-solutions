@@ -60,6 +60,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
+| [0118-pascals-triangle](https://github.com/Krithika060607/leetcode-solutions/tree/master/0118-pascals-triangle) |
 ## Math
 |  |
 | ------- |
@@ -69,6 +70,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Krithika060607/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Krithika060607/leetcode-solutions/tree/master/0118-pascals-triangle) |
 ## Memoization
 |  |
 | ------- |
