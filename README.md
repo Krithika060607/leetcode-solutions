@@ -79,4 +79,12 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Krithika060607/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Hash Table
+|  |
+| ------- |
+| [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
+## String
+|  |
+| ------- |
+| [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
 <!---LeetCode Topics End-->
