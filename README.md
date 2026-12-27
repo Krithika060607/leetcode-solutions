@@ -59,6 +59,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Krithika060607/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/Krithika060607/leetcode-solutions/tree/master/0118-pascals-triangle) |
 ## Math
@@ -87,4 +88,12 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Krithika060607/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Krithika060607/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
