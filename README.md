@@ -65,6 +65,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Krithika060607/leetcode-solutions/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
@@ -79,6 +80,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Krithika060607/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Hash Table
 |  |
@@ -96,4 +98,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Krithika060607/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
