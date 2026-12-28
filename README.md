@@ -64,6 +64,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0118-pascals-triangle](https://github.com/Krithika060607/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 ## Math
 |  |
 | ------- |
@@ -128,6 +129,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Krithika060607/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 ## Design
 |  |
 | ------- |
@@ -137,4 +139,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
