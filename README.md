@@ -65,6 +65,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 ## Math
 |  |
 | ------- |
@@ -130,6 +131,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0155-min-stack](https://github.com/Krithika060607/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 ## Design
 |  |
 | ------- |
@@ -143,4 +145,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
