@@ -123,10 +123,12 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Krithika060607/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Krithika060607/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
