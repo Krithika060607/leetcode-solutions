@@ -95,6 +95,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## String
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Krithika060607/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
 ## Binary Search
 |  |
@@ -128,6 +129,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Krithika060607/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Krithika060607/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
