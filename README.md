@@ -74,6 +74,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0066-plus-one](https://github.com/Krithika060607/leetcode-solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Krithika060607/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0326-power-of-three](https://github.com/Krithika060607/leetcode-solutions/tree/master/0326-power-of-three) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -110,6 +111,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0326-power-of-three](https://github.com/Krithika060607/leetcode-solutions/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
 | ------- |
