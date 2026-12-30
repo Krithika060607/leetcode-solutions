@@ -64,6 +64,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0118-pascals-triangle](https://github.com/Krithika060607/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Krithika060607/leetcode-solutions/tree/master/0853-car-fleet) |
@@ -93,6 +94,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
 |  |
 | ------- |
@@ -103,6 +105,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Krithika060607/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -116,6 +119,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -168,6 +172,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Sorting
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0853-car-fleet](https://github.com/Krithika060607/leetcode-solutions/tree/master/0853-car-fleet) |
 ## Tree
 |  |
