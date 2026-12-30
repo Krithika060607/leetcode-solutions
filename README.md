@@ -95,11 +95,13 @@ I'm always interested in connecting with fellow developers, learning new technol
 | ------- |
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/Krithika060607/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
+| [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -155,6 +157,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Krithika060607/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Simulation
 |  |
 | ------- |
@@ -196,4 +199,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Krithika060607/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
