@@ -206,4 +206,8 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Database
+|  |
+| ------- |
+| [1211-queries-quality-and-percentage](https://github.com/Krithika060607/leetcode-solutions/tree/master/1211-queries-quality-and-percentage) |
 <!---LeetCode Topics End-->
