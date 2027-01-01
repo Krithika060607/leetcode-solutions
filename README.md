@@ -68,6 +68,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Krithika060607/leetcode-solutions/tree/master/0853-car-fleet) |
+| [2899-last-visited-integers](https://github.com/Krithika060607/leetcode-solutions/tree/master/2899-last-visited-integers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Krithika060607/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Math
 |  |
@@ -169,6 +170,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [2899-last-visited-integers](https://github.com/Krithika060607/leetcode-solutions/tree/master/2899-last-visited-integers) |
 ## Monotonic Stack
 |  |
 | ------- |
