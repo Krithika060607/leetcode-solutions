@@ -107,6 +107,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0290-word-pattern](https://github.com/Krithika060607/leetcode-solutions/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Krithika060607/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Krithika060607/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Krithika060607/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Binary Search
 |  |
@@ -129,6 +130,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Krithika060607/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Krithika060607/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Bit Manipulation
 |  |
