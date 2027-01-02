@@ -65,6 +65,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 | [0150-evaluate-reverse-polish-notation](https://github.com/Krithika060607/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0287-find-the-duplicate-number](https://github.com/Krithika060607/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Krithika060607/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0605-can-place-flowers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0735-asteroid-collision](https://github.com/Krithika060607/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Krithika060607/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Krithika060607/leetcode-solutions/tree/master/0853-car-fleet) |
@@ -229,5 +230,6 @@ I'm always interested in connecting with fellow developers, learning new technol
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/Krithika060607/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Krithika060607/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 <!---LeetCode Topics End-->
