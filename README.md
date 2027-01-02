@@ -219,6 +219,7 @@ I'm always interested in connecting with fellow developers, learning new technol
 |  |
 | ------- |
 | [0607-sales-person](https://github.com/Krithika060607/leetcode-solutions/tree/master/0607-sales-person) |
+| [0610-triangle-judgement](https://github.com/Krithika060607/leetcode-solutions/tree/master/0610-triangle-judgement) |
 | [1211-queries-quality-and-percentage](https://github.com/Krithika060607/leetcode-solutions/tree/master/1211-queries-quality-and-percentage) |
 ## Binary Indexed Tree
 |  |
